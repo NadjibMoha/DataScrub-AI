@@ -1,0 +1,13 @@
+streamlit
+numpy
+pandas
+google-genai
+openai
+plotly
+python-dotenv
+pydantic
+nbformat>=4.2.0
+ipywidgets
+tabulate
+
+ipykernel
