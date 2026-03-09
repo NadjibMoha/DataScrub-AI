@@ -25,8 +25,8 @@ AI-powered data cleaning agent — upload a CSV, get an automated audit, review 
 ### 1. Clone the repository
 
 ```bash
-git clone <repo-url>
-cd 202601_data_cleaning_pandas_python-main
+git clone https://github.com/NadjibMoha/DataScrub-AI.git
+cd DataScrub-AI
 ```
 
 ### 2. Create a virtual environment (recommended)
