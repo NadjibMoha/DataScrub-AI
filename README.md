@@ -1,6 +1,6 @@
 # ⚡ DataScrub AI
 
-AI-powered data cleaning agent — upload a CSV, get an automated audit, review the proposed fixes, and download the cleaned result. Supports both **Google Gemini** and **OpenAI** as LLM backends.
+AI-powered data cleaning agent. Upload a CSV, get an automated audit, review the proposed fixes, and download the cleaned result. Supports both **Google Gemini** and **OpenAI** as LLM backends.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.30+-red)
